@@ -12,6 +12,10 @@ async function main() {
   await mongoose.connect(MONGO_URL);
 }
 
+async function main() {
+  await mongoose.connect(MONGO_URL);
+}
+
 const initDB = async () => {
   try {
     await Listing.deleteMany({});
