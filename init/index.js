@@ -8,6 +8,13 @@ main()
   .then(() => console.log("✅ Connected to DB"))
   .catch((err) => console.error("❌ DB Connection Error:", err));
 
+
+
+  main()
+  .then(() => console.log("✅ Connected to DB"))
+  .catch((err) => console.error("❌ DB Connection Error:", err));
+
+  
 async function main() {
   await mongoose.connect(MONGO_URL);
 }
