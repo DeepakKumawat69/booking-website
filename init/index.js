@@ -24,4 +24,19 @@ const initDB = async () => {
   }
 };
 
+
+const initDB = async () => {
+  try {
+    await Listing.deleteMany({});
+    await Listing.insertMany(initData.data);
+    console.log("✅ Database seeded successfully!");
+  } catch (err) {
+    console.error("❌ Error seeding database:", err);
+  } finally {
+    mongoose.connection.close();
+  }
+};
+
+
+
 initDB();
