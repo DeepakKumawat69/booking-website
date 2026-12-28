@@ -30,6 +30,12 @@ app.use(express.static(path.join(__dirname,"/public")));
 app.use(express.urlencoded({ extended: true }));
 app.use(methodOverride("_method"));
 
+
+// Middleware
+app.use(express.urlencoded({ extended: true }));
+app.use(methodOverride("_method"));
+
+
 // Root route
 app.get("/", (req, res) => {
   res.send("Hi, I am root");
