@@ -19,19 +19,6 @@ async function main() {
 }
 main();
 
-
-async function main() {
-  try {
-    await mongoose.connect(MONGO_URL);
-    console.log("Connected to DB");
-  } catch (err) {
-    console.error("DB Connection Error:", err);
-  }
-}
-main();
-
-
-
 // Set EJS as the view engine
 app.engine("ejs", ejsMate);
 app.set("view engine", "ejs");
