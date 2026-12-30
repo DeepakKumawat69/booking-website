@@ -35,6 +35,11 @@ app.get("/", (req, res) => {
   res.send("Hi, I am root");
 });
 
+
+app.get("/", (req, res) => {
+  res.send("Hi, I am root");
+});
+
 // INDEX - list all listings
 app.get("/listings", async (req, res) => {
   try {
