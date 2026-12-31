@@ -6,6 +6,14 @@ const listingSchema = new Schema({
     type: String,
     required: true,
   },
+
+  const listingSchema = new Schema({
+  title: {
+    type: String,
+    required: true,
+  },
+
+  
   description: String,
   image: {
     filename: String,
