@@ -16,11 +16,5 @@ const listingSchema = new Schema({
   country: String,
 });
 
-  price: Number,
-  location: String,
-  country: String,
-});
-
-
 const Listing = mongoose.model("Listing", listingSchema);
 module.exports = Listing;
