@@ -22,6 +22,11 @@ const initDB = async () => {
   } finally {
     mongoose.connection.close();
   }
+
+  finally {
+    mongoose.connection.close();
+  }
+  
 };
 
 initDB();
